@@ -36,7 +36,7 @@ jobs:
           cp -r .next/static .next/standalone/.next/static
           cp -r prisma .next/standalone/prisma
           cd .next/standalone
-          node -e "require('sharp'); require('@prisma/client'); console.log('Production dependencies loaded successfully')"
+          node -e "require('sharp'); require('@prisma/client'); require('@prisma/adapter-mariadb'); console.log('Production dependencies loaded successfully')"
           zip -qr ../../vedanga-cpanel-production.zip .
       - uses: actions/upload-artifact@v4
         with:

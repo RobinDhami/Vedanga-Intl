@@ -17,6 +17,11 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   experimental: {
+    serverComponentsExternalPackages: [
+      "@prisma/client",
+      "@prisma/adapter-mariadb",
+      "mariadb",
+    ],
     outputFileTracingIncludes: {
       "/api/admin/uploads": ["./node_modules/@img/sharp-linux-x64/**/*", "./node_modules/@img/sharp-libvips-linux-x64/**/*"],
     },
