@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowRight, Megaphone } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -30,17 +31,30 @@ export default function LatestUpdates() {
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {updates.slice(0, 3).map((update) => (
-            <article key={update.id} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-red-50 text-[#D41D33]">
-                <Megaphone className="h-5 w-5" />
-              </div>
-              <h3 className="mb-3 text-xl font-semibold text-slate-900">{update.title}</h3>
-              <p className="line-clamp-3 text-slate-600">{update.excerpt}</p>
-              {update.link ? (
-                <Link href={update.link} className="mt-5 inline-flex items-center gap-2 font-semibold text-[#D41D33] hover:text-[#b31828]">
-                  Learn more <ArrowRight className="h-4 w-4" />
-                </Link>
+            <article key={update.id} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              {update.image_url ? (
+                <div className="relative aspect-[16/9] w-full bg-slate-100">
+                  <Image
+                    src={update.image_url}
+                    alt={update.title}
+                    fill
+                    sizes="(max-width: 767px) 100vw, 33vw"
+                    className="object-cover"
+                  />
+                </div>
               ) : null}
+              <div className="p-6">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-red-50 text-[#D41D33]">
+                  <Megaphone className="h-5 w-5" />
+                </div>
+                <h3 className="mb-3 text-xl font-semibold text-slate-900">{update.title}</h3>
+                <p className="line-clamp-3 text-slate-600">{update.excerpt}</p>
+                {update.link ? (
+                  <Link href={update.link} className="mt-5 inline-flex items-center gap-2 font-semibold text-[#D41D33] hover:text-[#b31828]">
+                    Learn more <ArrowRight className="h-4 w-4" />
+                  </Link>
+                ) : null}
+              </div>
             </article>
           ))}
         </div>
