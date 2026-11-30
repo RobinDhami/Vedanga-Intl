@@ -35,6 +35,10 @@ jobs:
           mkdir -p .next/standalone/.next
           cp -r .next/static .next/standalone/.next/static
           cp -r prisma .next/standalone/prisma
+          test -f node_modules/.prisma/client/query_compiler_bg.wasm
+          mkdir -p .next/standalone/node_modules/.prisma
+          cp -r node_modules/.prisma/client .next/standalone/node_modules/.prisma/client
+          test -f .next/standalone/node_modules/.prisma/client/query_compiler_bg.wasm
           cd .next/standalone
           node -e "require('sharp'); require('@prisma/client'); require('@prisma/adapter-mariadb'); console.log('Production dependencies loaded successfully')"
           zip -qr ../../vedanga-cpanel-production.zip .
