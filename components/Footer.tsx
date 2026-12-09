@@ -35,8 +35,11 @@ const Footer = () => {
                         <div className="space-y-2">
                             <p className="text-gray-400">Rabibhawan, Kathmandu</p>
 
-                            <p className="text-gray-400"> <Link href="tel:015372578">Telephone: 01-5372578</Link></p>
-                            <p className="text-gray-400"> <Link href="tel:+9779851150743">Mobile: 9851150743</Link></p>
+                            <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-gray-400">
+                                <Link href="tel:015372578">Telephone: 01-5372578</Link>
+                                <span className="text-gray-600" aria-hidden="true">|</span>
+                                <Link href="tel:+9779851150743">Mobile: 9851150743</Link>
+                            </p>
 
 
                             <p className="text-gray-400"> <Link href="mailto:info@vedanga.edu.np">Email: info@vedanga.edu.np</Link></p>

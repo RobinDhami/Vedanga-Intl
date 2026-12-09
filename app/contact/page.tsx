@@ -97,10 +97,12 @@ export default function Contact() {
                       <Phone className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-gray-800">Telephone</h3>
-                      <p className="text-gray-600 mt-1">01-5372578</p>
-                      <h3 className="mt-3 font-medium text-gray-800">Mobile</h3>
-                      <p className="text-gray-600 mt-1">+977 9851150743</p>
+                      <h3 className="font-medium text-gray-800">Contact numbers</h3>
+                      <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-gray-600">
+                        <span>Telephone: 01-5372578</span>
+                        <span className="hidden text-gray-300 sm:inline" aria-hidden="true">|</span>
+                        <span>Mobile: +977 9851150743</span>
+                      </div>
                     </div>
                   </div>
                   <Link
