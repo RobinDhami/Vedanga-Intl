@@ -35,10 +35,11 @@ const Footer = () => {
                         <div className="space-y-2">
                             <p className="text-gray-400">Rabibhawan, Kathmandu</p>
 
-                            <p className="text-gray-400"> <Link href="tel:01-5372578 ">Phone: 01-5372578 </Link></p>
+                            <p className="text-gray-400"> <Link href="tel:015372578">Telephone: 01-5372578</Link></p>
+                            <p className="text-gray-400"> <Link href="tel:+9779851150743">Mobile: 9851150743</Link></p>
 
 
-                            <p className="text-gray-400"> <Link href="mailto:vedanga79@gmail.com">Email: vedanga79@gmail.com </Link></p>
+                            <p className="text-gray-400"> <Link href="mailto:info@vedanga.edu.np">Email: info@vedanga.edu.np</Link></p>
                         </div>
                         <div className="flex space-x-4 mt-4">
                             {socialLinks.map((social, index) => (

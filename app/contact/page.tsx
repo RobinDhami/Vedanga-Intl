@@ -97,12 +97,14 @@ export default function Contact() {
                       <Phone className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-medium text-gray-800">Phone</h3>
-                      <p className="text-gray-600 mt-1">+977 9841398513</p>
+                      <h3 className="font-medium text-gray-800">Telephone</h3>
+                      <p className="text-gray-600 mt-1">01-5372578</p>
+                      <h3 className="mt-3 font-medium text-gray-800">Mobile</h3>
+                      <p className="text-gray-600 mt-1">+977 9851150743</p>
                     </div>
                   </div>
                   <Link
-                    href="tel:+977984-1777518"
+                    href="tel:+9779851150743"
                     className="flex items-center justify-center gap-2 px-4 py-2 bg-[#D41D33] hover:bg-[#b31828] text-white rounded-lg transition-colors"
                   >
                     <PhoneCall className="h-4 w-4" />
@@ -117,12 +119,12 @@ export default function Contact() {
                     </div>
                     <div>
                       <h3 className="font-medium text-gray-800">Email</h3>
-                      <p className="text-gray-600 mt-1">vedanga79@gmail.com
+                      <p className="text-gray-600 mt-1">info@vedanga.edu.np
                       </p>
                     </div>
                   </div>
                   <Link
-                    href="mailto:vedanga79@gmail.com"
+                    href="mailto:info@vedanga.edu.np"
                     className="flex items-center justify-center gap-2 px-4 py-2 bg-[#D41D33] hover:bg-[#b31828] text-white rounded-lg transition-colors"
                   >
                     <Mail className="h-4 w-4" />
