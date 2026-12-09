@@ -513,8 +513,8 @@ export function AdminCollectionPage({ route }: { route: AdminCollectionRoute }) 
                   <input className="rounded-xl border border-gray-200 px-4 py-3 outline-none transition focus:border-[#D41D33]" value={form.title ?? ""} onChange={(event) => setForm((current) => ({ ...current, title: event.target.value }))} />
                 </label>
                 <label className="grid gap-2 text-sm font-medium text-gray-700">
-                  Summary
-                  <textarea className="min-h-[120px] rounded-xl border border-gray-200 px-4 py-3 outline-none transition focus:border-[#D41D33]" value={form.excerpt ?? ""} onChange={(event) => setForm((current) => ({ ...current, excerpt: event.target.value }))} />
+                  Description (shown on the notice board)
+                  <textarea placeholder="Add the notice details, date, or important information" className="min-h-[120px] rounded-xl border border-gray-200 px-4 py-3 outline-none transition focus:border-[#D41D33]" value={form.excerpt ?? ""} onChange={(event) => setForm((current) => ({ ...current, excerpt: event.target.value }))} />
                 </label>
                 <label className="grid gap-2 text-sm font-medium text-gray-700">
                   Optional link
